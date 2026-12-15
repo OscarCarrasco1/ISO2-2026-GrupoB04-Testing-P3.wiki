@@ -374,5 +374,3 @@ Las demás decisiones tienen una sola condición y usan los casos del apartado 8
 - **La implementación condiciona el diseño.** Validar en el constructor separa los casos inválidos, el orden de las reglas decide qué combinaciones son alcanzables, y la interfaz `IConsola` permite probar el programa sin teclado.
 
 Las conjeturas de errores encontraron **dos defectos** de gravedad baja, LD11 y LH09. Se corrigieron en el Paso 3 y están descritos en el [informe de testing](Informe-de-testing).
-
-**Nota sobre el PDF.** En el anexo B, la columna «Resultado observado» tiene erratas en LS02, LS08, LS12 y LS13. El resultado esperado es correcto y es el que se usa en esta wiki y en los tests, que pasan.
